@@ -1,0 +1,23 @@
+/* estilos.css */
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        /* Se mueve exactamente la mitad del ancho del contenedor */
+        transform: translateX(calc(-50% - 12px));
+    }
+}
+
+.animate-infinite-scroll {
+    /* Forzamos a que la animación se aplique */
+    display: flex !important;
+    width: max-content !important;
+    animation: scroll 40s linear infinite !important;
+}
+
+/* Pausa al tocar */
+.animate-infinite-scroll:hover {
+    animation-play-state: paused;
+}

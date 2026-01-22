@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestros 2 Meses ❤️</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style/estilos.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <style>
+        .font-love {
+            font-family: 'Dancing Script', cursive;
+        }
+
+        .font-main {
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* Ocultar barra de scroll del carrusel */
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* Animación suave de fondo */
+        .bg-gradient-animate {
+            /* Cargamos la imagen de fondo y el gradiente encima */
+            background:
+                linear-gradient(-45deg, rgba(255, 241, 242, 0.514), rgba(255, 228, 230, 0.514), rgba(254, 205, 211, 0.548)),
+                url('images/bg.png');
+            /* Asegúrate de que la ruta sea correcta */
+
+            background-size: 400% 400%, cover;
+            /* El gradiente se mueve, la imagen cubre todo */
+            background-attachment: fixed;
+            /* Esto hace que el fondo se quede quieto mientras haces scroll */
+            background-position: center;
+            animation: gradient 15s ease infinite;
+        }
+
+        @keyframes gradient {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-gradient-animate font-main text-gray-800">
+
+    <header class="flex flex-col items-center justify-center min-h-screen text-center p-6">
+        <div class="animate-pulse mb-6">
+            <span class="text-7xl">💖</span>
+        </div>
+        <h1 class="font-love text-6xl md:text-8xl text-rose-600 mb-4 drop-shadow-sm">
+            2 Meses Juntos
+        </h1>
+        <p class="text-rose-400 italic text-xl md:text-2xl max-w-md">
+            "No importa la distancia, siempre estamos bajo el mismo cielo."
+        </p>
+
+        <div class="mt-12 max-w-md mx-auto text-center">
+            <p class="text-sm text-rose-400 mb-4 uppercase tracking-widest font-semibold">Nuestra Melodía</p>
+
+            <audio id="musicaFondo" loop>
+                <source src="music/musica1.mp3" type="audio/mpeg">
+            </audio>
+
+            <button id="btn-musica"
+                class="group relative inline-flex items-center justify-center p-0.5 mb-2 mr-2 overflow-hidden text-sm font-medium text-gray-900 rounded-full group bg-gradient-to-br from-rose-200 to-pink-300 group-hover:from-rose-200 group-hover:to-pink-300 hover:text-white focus:ring-4 focus:outline-none focus:ring-rose-100">
+                <span
+                    class="relative px-10 py-4 transition-all ease-in duration-75 bg-white rounded-full group-hover:bg-opacity-0 flex items-center gap-3">
+                    <span id="icon-musica"
+                        class="text-2xl text-rose-500 group-hover:text-white transition-colors">▶</span>
+                    <span class="font-main text-rose-600 group-hover:text-white transition-colors">Reproducir</span>
+                </span>
+            </button>
+        </div>
+
+        <div class="text-center mt-5 pb-12 text-rose-400">
+            <p class="text-sm italic">Hecho con el ❤️ por Benja</p>
+            <p class="text-xs mt-2 uppercase tracking-tighter italic">2025 -> Para Siempre</p>
+        </div>
+
+        <div class="mt-10 animate-bounce text-rose-500">
+            <p class="text-sm uppercase tracking-widest">Baja para ver más</p>
+            <span>↓</span>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 pb-20">
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-20">
+            <div class="bg-white p-4 rounded-3xl shadow-xl transform hover:-rotate-2 transition-all duration-500">
+                <img src="images/foto2.jpeg" alt="Nosotros 1" class="rounded-2xl w-full h-[400px] object-cover mb-4">
+                <p class="text-center font-love text-3xl text-rose-500">Donde todo empezó</p>
+            </div>
+            <div class="bg-white p-4 rounded-3xl shadow-xl transform hover:rotate-2 transition-all duration-500">
+                <img src="images/foto1.jpeg" alt="Nosotros 2" class="rounded-2xl w-full h-[400px] object-cover mb-4">
+                <p class="text-center font-love text-3xl text-rose-500">Mi lugar favorito: VOS</p>
+            </div>
+        </div>
+
+        <section class="mb-20">
+            <h3 class="font-love text-4xl text-center text-rose-600 mb-8">Nuestros momentos...</h3>
+
+            <div class="overflow-hidden w-full bg-transparent">
+
+                <div class="overflow-hidden w-full">
+                    <div id="carousel-novios" class="animate-infinite-scroll flex gap-6 py-10 w-max">
+
+                        <div class="flex gap-6">
+                            <div class="min-w-[300px] h-72 p-4 bg-white rounded-2xl shadow-lg">
+                                <img src="images/carrusel/foto3.jpeg" alt="Foto"
+                                    class="rounded-2xl w-full h-[230px] object-cover">
+                                <p class="text-center font-love text-2xl text-rose-500">Cafecito juntos</p>
+                            </div>
+                            <div class="min-w-[300px] h-72 p-4 bg-white rounded-2xl shadow-lg">
+                                <img src="images/carrusel/foto4.jpeg" alt="Foto"
+                                    class="rounded-2xl w-full h-[230px] object-cover">
+                                <p class="text-center font-love text-2xl text-rose-500">Charlas interminables</p>
+                            </div>
+                            <div class="min-w-[300px] h-72 p-4 bg-white rounded-2xl shadow-lg">
+                                <img src="images/carrusel/foto5.jpeg" alt="Foto"
+                                    class="rounded-2xl w-full h-[230px] object-cover">
+                                <p class="text-center font-love text-2xl text-rose-500">Vistas hermosas, JUNTOS</p>
+                            </div>
+                            <div class="min-w-[300px] h-72 p-4 bg-white rounded-2xl shadow-lg">
+                                <img src="images/carrusel/foto6.jpeg" alt="Foto"
+                                    class="rounded-2xl w-full h-[230px] object-cover">
+                                <p class="text-center font-love text-2xl text-rose-500">Conocer a tu mami</p>
+                            </div>
+                            <div class="min-w-[300px] h-72 p-4 bg-white rounded-2xl shadow-lg">
+                                <img src="images/carrusel/foto7.jpeg" alt="Foto"
+                                    class="rounded-2xl w-full h-[230px] object-cover">
+                                <p class="text-center font-love text-2xl text-rose-500">Arianita</p>
+                            </div>
+                            <div class="min-w-[300px] h-72 p-4 bg-white rounded-2xl shadow-lg">
+                                <img src="images/carrusel/foto8.jpeg" alt="Foto"
+                                    class="rounded-2xl w-full h-[230px] object-cover">
+                                <p class="text-center font-love text-2xl text-rose-500">Nuestro arbolito</p>
+                            </div>
+                            <div class="min-w-[300px] h-72 p-4 bg-white rounded-2xl shadow-lg">
+                                <img src="images/carrusel/foto9.jpeg" alt="Foto"
+                                    class="rounded-2xl w-full h-[230px] object-cover">
+                                <p class="text-center font-love text-2xl text-rose-500">Tu bautizo</p>
+                            </div>
+                            <div class="min-w-[300px] h-72 p-4 bg-white rounded-2xl shadow-lg">
+                                <img src="images/carrusel/foto11.jpeg" alt="Foto"
+                                    class="rounded-2xl w-full h-[230px] object-cover">
+                                <p class="text-center font-love text-2xl text-rose-500">Skincare...</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-6" aria-hidden="true">
+                            <div class="min-w-[300px] h-72 p-4 bg-white rounded-2xl shadow-lg">
+                                <img src="images/carrusel/foto3.jpeg" alt="Foto"
+                                    class="rounded-2xl w-full h-[230px] object-cover">
+                                <p class="text-center font-love text-2xl text-rose-500">Cafecito juntos</p>
+                            </div>
+                            <div class="min-w-[300px] h-72 p-4 bg-white rounded-2xl shadow-lg">
+                                <img src="images/carrusel/foto4.jpeg" alt="Foto"
+                                    class="rounded-2xl w-full h-[230px] object-cover">
+                                <p class="text-center font-love text-2xl text-rose-500">Charlas interminables</p>
+                            </div>
+                            <div class="min-w-[300px] h-72 p-4 bg-white rounded-2xl shadow-lg">
+                                <img src="images/carrusel/foto5.jpeg" alt="Foto"
+                                    class="rounded-2xl w-full h-[230px] object-cover">
+                                <p class="text-center font-love text-2xl text-rose-500">Vistas hermosas, JUNTOS</p>
+                            </div>
+                            <div class="min-w-[300px] h-72 p-4 bg-white rounded-2xl shadow-lg">
+                                <img src="images/carrusel/foto6.jpeg" alt="Foto"
+                                    class="rounded-2xl w-full h-[230px] object-cover">
+                                <p class="text-center font-love text-2xl text-rose-500">Conocer a tu mami</p>
+                            </div>
+                            <div class="min-w-[300px] h-72 p-4 bg-white rounded-2xl shadow-lg">
+                                <img src="images/carrusel/foto7.jpeg" alt="Foto"
+                                    class="rounded-2xl w-full h-[230px] object-cover">
+                                <p class="text-center font-love text-2xl text-rose-500">Arianita</p>
+                            </div>
+                            <div class="min-w-[300px] h-72 p-4 bg-white rounded-2xl shadow-lg">
+                                <img src="images/carrusel/foto8.jpeg" alt="Foto"
+                                    class="rounded-2xl w-full h-[230px] object-cover">
+                                <p class="text-center font-love text-2xl text-rose-500">Nuestro arbolito</p>
+                            </div>
+                            <div class="min-w-[300px] h-72 p-4 bg-white rounded-2xl shadow-lg">
+                                <img src="images/carrusel/foto9.jpeg" alt="Foto"
+                                    class="rounded-2xl w-full h-[230px] object-cover">
+                                <p class="text-center font-love text-2xl text-rose-500">Tu bautizo</p>
+                            </div>
+                            <div class="min-w-[300px] h-72 p-4 bg-white rounded-2xl shadow-lg">
+                                <img src="images/carrusel/foto11.jpeg" alt="Foto"
+                                    class="rounded-2xl w-full h-[230px] object-cover">
+                                <p class="text-center font-love text-2xl text-rose-500">Skincare...</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="max-w-md mx-auto mb-20">
+            <div class="bg-white p-4 rounded-3xl shadow-xl transform hover:-rotate-2 transition-all duration-500">
+                <img src="images/foto10.jpeg" alt="Nosotros 1" class="rounded-2xl w-full h-[400px] object-cover mb-4">
+                <p class="text-center font-love text-3xl text-rose-500">Un Hasta Pronto...</p>
+            </div>
+        </div>
+
+        <section class="bg-white rounded-[2rem] p-8 md:p-16 shadow-2xl border border-rose-100 relative overflow-hidden">
+            <div class="absolute top-0 right-0 p-4 opacity-10 text-8xl">💌</div>
+
+            <h2 class="font-love text-5xl text-rose-600 mb-8 text-center">Para mi amor...</h2>
+            <div class="space-y-6 text-gray-700 text-lg leading-relaxed text-center max-w-2xl mx-auto">
+                <p>
+                    Quién hubiera dicho que todo empezaría con algo tan casual.
+                    Recuerdo perfectamente cómo nos conocimos: yo ayudándote con las cuentas que manejabas.
+                    Estaba muy nervioso, pensé que no volveriamos a interactuar, pero el destino tenía otros planes.
+                    Empezamos a hablar más allá de las pantallas y lo que era una simple charla se convirtió
+                    en el descubrimiento más lindo de mi vida.
+                </p>
+                <p>
+                    A medida que pasaban los días,
+                    me di cuenta de que teníamos un universo de cosas en común.
+                    Me cautivó tu amor por la lectura, esas ganas constantes de aprender
+                    ,tu determinación al hacer las cosas y muchísimo más...
+                    Encontré en vos no solo a alguien que me gustaba,
+                    sino a alguien que admiraba profundamente por su forma de ver la vida.
+
+                </p>
+                <p>
+                    Pasamos de los mensajes a los hechos, y guardo cada momento como un tesoro.
+                    El día que finalmente nos dijimos que nos gustábamos,
+                    la magia de nuestro primer beso, la primera vez que tomamos nuestras manos,
+                    el momento en el que te pregunté si podíamos ser pareja...
+                    Ese fue el inicio de esta relación que hoy celebramos.
+
+                </p>
+                <p>
+                    Hoy cumplimos dos meses, aunque todo va de maravilla,
+                    no puedo negar que te extraño. Hemos tenido nuestras altas y bajas,
+                    como cualquier pareja, pero hemos decidido seguir adelante porque lo que
+                    sentimos es más grande que cualquier obstáculo. Estar lejos físicamente es difícil,
+                    pero me he dado cuenta de algo: la distancia no nos debilita, nos hace más fuertes.
+                    Nos obliga a valorarnos más, a comunicarnos mejor y a desear estar juntos con más ganas.
+                </p>
+
+                <p>
+                    Lo más lindo de nosotros es que no solo vivimos el hoy,
+                    sino que miramos hacia el mismo horizonte.
+                    Tenemos esa misma visión del futuro, queremos construir algo sólido,
+                    paso a paso. Mi mayor sueño hoy es que sigamos trabajando por ese objetivo:
+                    construir un hogar feliz juntos, donde la distancia sea solo un recuerdo lejano
+                    y donde Dios y nuestro amor sean la base de todo.
+                </p>
+
+                <p class="font-bold text-rose-500 text-2xl font-love">¡Sos Sublime!</p>
+                <p class="font-bold text-rose-500 text-3xl font-love">¡Te amo y te extraño demasiado!</p>
+            </div>
+
+        </section>
+
+        
+    </main>
+
+    <footer>
+        <p><br></p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
